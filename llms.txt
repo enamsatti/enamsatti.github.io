@@ -1,0 +1,19 @@
+# AegisMD
+
+> Early-stage, pre-deployment clinical AI safety assessments for healthcare AI vendors.
+
+AegisMD helps healthcare AI vendors prepare for hospital buyer and procurement questions before wider deployment. Assessments examine how patient harm could arise, whether clinician oversight works in practice, and what happens when a clinician and the model disagree, performance drifts, or deployment needs to be suspended.
+
+AegisMD is not a regulator, a certification, or clinical validation. AegisMD does not currently assess against the Lead Zero Standard.
+
+Founder: Enam Satti, MBBS, ex-clinician and clinical AI safety architect. He wrote the Lead Zero public working paper.
+
+## Key pages
+
+- [AegisMD homepage](https://enamsatti.github.io/): Pre-deployment clinical AI safety assessment for vendors, including who AegisMD is for and what it is not.
+- [Sitemap](https://enamsatti.github.io/sitemap.xml)
+
+## Founder profiles
+
+- [ORCID](https://orcid.org/0009-0007-3666-617X)
+- [LinkedIn](https://www.linkedin.com/in/enam-satti-070a57352)
